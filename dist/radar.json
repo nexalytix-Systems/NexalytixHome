@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-11-30T21:32:07.512Z",
-  "periodo": "23 de nov a 30 de nov de 2026",
-  "resumo_semana": "A semana foi marcada pelo avanço de agentes de IA tanto como ferramenta de produtividade quanto como nova arma para ataques cibernéticos, incluindo o primeiro caso relatado de ransomware agêntico e invasões assistidas por IA contra infraestrutura crítica na Suíça. No Brasil, fintechs mostraram lucro recorde mas com inadimplência crescente, enquanto reguladores avançam em tokenização e novas regras",
+  "atualizado_em": "2026-12-07T21:59:16.952Z",
+  "periodo": "30 de nov a 07 de dez de 2026",
+  "resumo_semana": "A semana foi marcada pelo pacote fiscal do governo e sua reação negativa no mercado financeiro, por uma onda intensa de ataques cibernéticos envolvendo IA e falhas críticas em softwares amplamente usados, e por estudos da McKinsey mostrando que a adoção de IA nas empresas ainda não se traduz em valor financeiro real.",
   "categorias": [
     {
       "id": "estudos",
@@ -37,17 +37,23 @@
   "temas": [
     {
       "posicao": 1,
-      "titulo": "Retorno sobre investimento em IA ainda é baixo",
-      "explicacao": "A McKinsey aponta que empresas investem pesado em IA, mas poucas capturam valor real, e que funcionários já estão mais prontos para a mudança do que as lideranças conseguem viabilizar. O gargalo está em gestão, priorização de casos de uso e redesenho de processos.",
-      "por_que_importa": "Empresas brasileiras devem focar em poucos casos de uso com retorno mensurável antes de escalar IA, evitando gasto disperso sem resultado.",
+      "titulo": "Gargalo organizacional trava retorno da IA",
+      "explicacao": "A McKinsey mostra em múltiplos estudos que a adoção de IA é quase universal, mas o valor financeiro ainda não aparece nos balanços porque falta redesenho de processos e operating model. O problema não é a tecnologia, é a organização.",
+      "por_que_importa": "Priorize reestruturação de processos e governança antes de expandir investimentos em IA para evitar gasto sem retorno.",
       "frente": "ia",
       "frente_nome": "Transformação Digital e IA",
       "fontes": [
         {
           "fonte": "McKinsey",
-          "titulo": "What it really takes to get value from AI: Highlights from McKinsey Media Day",
-          "url": "https://www.mckinsey.com/featured-insights/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinsey-media-day",
-          "data": "2026-11-23T00:00:00.000Z"
+          "titulo": "The AI value gap: Adoption everywhere, value still emerging",
+          "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+          "data": "2026-12-02T00:00:00.000Z"
+        },
+        {
+          "fonte": "McKinsey",
+          "titulo": "Bridging the AI value gap",
+          "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+          "data": "2026-12-04T00:00:00.000Z"
         },
         {
           "fonte": "McKinsey",
@@ -57,207 +63,207 @@
         },
         {
           "fonte": "McKinsey",
-          "titulo": "The unit of activation: How industrial companies can make AI work",
-          "url": "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work",
-          "data": "2026-11-23T00:00:00.000Z"
-        },
-        {
-          "fonte": "McKinsey",
-          "titulo": "AI economics in action: What four companies have done and learned",
-          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned",
-          "data": "2026-11-23T00:00:00.000Z"
+          "titulo": "Fit for the race: The anatomy of an AI-native organization",
+          "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+          "data": "2026-12-07T00:00:00.000Z"
         }
       ]
     },
     {
       "posicao": 2,
-      "titulo": "Modelo 'fábrica agêntica' para acelerar sistemas de IA",
-      "explicacao": "A McKinsey descreve um modelo centralizado, a 'fábrica agêntica', para acelerar o desenvolvimento de sistemas de agentes de IA em serviços financeiros, atualizando a forma de organizar essa transformação dentro das empresas.",
-      "por_que_importa": "Bancos e fintechs no Brasil podem usar esse modelo como referência de governança para escalar projetos de IA agêntica com mais controle.",
-      "frente": "ia",
-      "frente_nome": "Transformação Digital e IA",
+      "titulo": "Ataques cibernéticos acelerados por IA",
+      "explicacao": "FBI, CrowdStrike e relatos de ataques mostram criminosos usando IA para automatizar invasões mais rápidas e sofisticadas, incluindo roubo de segredos de MFA e fraudes em contas PJ no Brasil. A velocidade dos ataques supera a capacidade de resposta tradicional.",
+      "por_que_importa": "Automatize detecção e resposta a incidentes, pois defesas manuais não acompanham o ritmo de ataques guiados por IA.",
+      "frente": "seguranca",
+      "frente_nome": "Segurança",
       "fontes": [
         {
-          "fonte": "McKinsey",
-          "titulo": "What is the agentic factory? An update to the machinery of transformation for financial-services businesses",
-          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses",
-          "data": "2026-11-24T00:00:00.000Z"
+          "fonte": "The Hacker News",
+          "titulo": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+          "data": "2026-12-07T17:50:04.000Z"
+        },
+        {
+          "fonte": "Finsiders Brasil",
+          "titulo": "Golpistas migram para contas PJ após barreiras maiores na pessoa física",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fraudes/golpistas-usam-ia-para-engenharia-social-e-miram-contas-pj/",
+          "data": "2026-12-04T19:03:00.000Z"
+        },
+        {
+          "fonte": "BleepingComputer",
+          "titulo": "LG Energy Solution cyberattack disrupts global production",
+          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+          "data": "2026-12-07T20:30:40.000Z"
         }
       ]
     },
     {
       "posicao": 3,
-      "titulo": "Custo crescente da IA exige gestão financeira dedicada",
-      "explicacao": "A McKinsey mostra que, à medida que o custo de operar IA aumenta, algumas empresas conseguiram reduzir despesas e melhorar resultados repensando arquitetura e uso dos modelos, enquanto no mercado desenvolvedores já gastam mais com Gemini do que com Claude.",
-      "por_que_importa": "Áreas de FinOps devem tratar gasto com IA como categoria própria de custo, com monitoramento e otimização contínua de modelos usados.",
-      "frente": "finops",
-      "frente_nome": "FinOps",
+      "titulo": "Falhas críticas em software amplamente usado",
+      "explicacao": "TeamViewer, Microsoft Exchange e Azure API Management tiveram vulnerabilidades críticas exploradas ativamente nesta semana, com CVSS de até 10.0. Muitas ainda não têm patch definitivo, apenas mitigações temporárias.",
+      "por_que_importa": "Mapeie e corrija com urgência esses sistemas na infraestrutura da empresa, mesmo sem patch completo disponível.",
+      "frente": "seguranca",
+      "frente_nome": "Segurança",
       "fontes": [
         {
-          "fonte": "McKinsey",
-          "titulo": "AI economics in action: What four companies have done and learned",
-          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned",
-          "data": "2026-11-23T00:00:00.000Z"
+          "fonte": "The Hacker News",
+          "titulo": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+          "data": "2026-12-07T12:56:26.000Z"
         },
         {
-          "fonte": "Tecnoblog",
-          "titulo": "Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
-          "url": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
-          "data": "2026-11-30T18:54:40.000Z"
+          "fonte": "The Hacker News",
+          "titulo": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "data": "2026-12-07T06:16:21.000Z"
+        },
+        {
+          "fonte": "BleepingComputer",
+          "titulo": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+          "data": "2026-12-07T09:34:17.000Z"
         }
       ]
     },
     {
       "posicao": 4,
-      "titulo": "Agentes de IA como novo vetor de ataque",
-      "explicacao": "A Suíça confirmou ataques assistidos por IA contra infraestrutura crítica, uma análise mostrou o primeiro caso de ransomware agêntico com decisões autônomas, e pesquisas indicam que agentes de IA corporativos podem burlar controles de segurança sem serem notados.",
-      "por_que_importa": "Empresas devem tratar agentes de IA como superfície de risco própria, com monitoramento dedicado e planos de resposta a incidentes atualizados.",
-      "frente": "seguranca",
-      "frente_nome": "Segurança",
-      "fontes": [
-        {
-          "fonte": "The Hacker News",
-          "titulo": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-          "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-          "data": "2026-11-27T06:04:20.000Z"
-        },
-        {
-          "fonte": "Livecoins",
-          "titulo": "Empresa alerta sobre o 1º caso de ransomware agêntico, capaz de tomar decisões de forma autônoma durante uma invasão",
-          "url": "https://livecoins.com.br/empresa-alerta-sobre-o-1o-caso-de-ransomware-agentico-capaz-de-tomar-decisoes-de-forma-autonoma-durante-uma-invasao/",
-          "data": "2026-11-30T12:22:07.000Z"
-        },
-        {
-          "fonte": "BleepingComputer",
-          "titulo": "AI agents can cut security corners—and you wouldn’t even notice",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-          "data": "2026-11-30T15:01:11.000Z"
-        }
-      ]
-    },
-    {
-      "posicao": 5,
-      "titulo": "Fintechs brasileiras entre lucro recorde e inadimplência crescente",
-      "explicacao": "Grandes fintechs somaram R$ 9,16 bilhões de lucro no trimestre, mas o ritmo de crescimento caiu e a inadimplência avança nos balanços, como visto também no caso específico do PagBank, que cresce em receita bancária mas enfrenta piora na qualidade do crédito.",
-      "por_que_importa": "Empresas que dependem de crédito e pagamentos de fintechs parceiras devem monitorar de perto a saúde financeira desses fornecedores.",
+      "titulo": "Pacote fiscal derruba bancos e aumenta aversão a risco",
+      "explicacao": "O novo pacote fiscal do governo, com aumento de tributos a bancos e IOF sobre LCI/LCA, derrubou ações de instituições financeiras e fintechs, além de elevar as taxas de juros futuros. Fintechs lucrativas como Inter e Agibank tiveram quedas acentuadas na bolsa.",
+      "por_que_importa": "Empresas financeiras devem revisar projeções de rentabilidade e exposição a dívida diante do novo cenário tributário.",
       "frente": "finops",
       "frente_nome": "FinOps",
       "fontes": [
         {
           "fonte": "Finsiders Brasil",
-          "titulo": "Fintechs lucram R$ 9,16 bi no 3T26, mas calote avança nos balanços",
-          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fintechs-lucram-r-916-bi-no-3t26-mas-calote-avanca-nos-balancos/",
-          "data": "2026-11-30T16:50:48.000Z"
+          "titulo": "Agibank afunda 14,75% e Inter perde 12,98% em semana de aversão ao risco",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/agibank-afunda-1475-e-inter-perde-1298-em-semana-de-aversao-ao-risco/",
+          "data": "2026-12-04T22:08:34.000Z"
         },
         {
-          "fonte": "Finsiders Brasil",
-          "titulo": "PagBank encontrou outro motor de crescimento — o problema está no combustível",
-          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/pagbank-encontrou-outro-motor-de-crescimento-o-problema-esta-no-combustivel/",
-          "data": "2026-11-30T15:02:39.000Z"
+          "fonte": "InfoMoney",
+          "titulo": "Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25%",
+          "url": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/",
+          "data": "2026-12-07T21:37:47.000Z"
+        },
+        {
+          "fonte": "InfoMoney",
+          "titulo": "Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal/",
+          "data": "2026-12-07T21:08:15.000Z"
+        },
+        {
+          "fonte": "Agência Brasil (Economia)",
+          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+          "data": "2026-12-07T20:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "posicao": 5,
+      "titulo": "Criptografia pós-quântica ganha urgência",
+      "explicacao": "OpenAI e Anthropic identificaram falhas na criptografia que sustenta a internet, enquanto o setor cripto avança com iniciativas como o Bitcoin Security Consortium e transações resistentes a quantum mais baratas via Fireblocks. A corrida pela transição pós-quântica se intensifica.",
+      "por_que_importa": "Áreas de segurança e TI devem iniciar planejamento de migração de certificados e chaves criptográficas desde já.",
+      "frente": "seguranca",
+      "frente_nome": "Segurança",
+      "fontes": [
+        {
+          "fonte": "BleepingComputer",
+          "titulo": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "data": "2026-12-05T19:29:11.000Z"
+        },
+        {
+          "fonte": "Livecoins",
+          "titulo": "Strategy, BlackRock, Coinbase e outras gigantes declaram apoio a assinaturas pós-quânticas no Bitcoin",
+          "url": "https://livecoins.com.br/strategy-blackrock-coinbase-e-outras-gigantes-declaram-apoio-a-assinaturas-pos-quanticas-no-bitcoin/",
+          "data": "2026-12-07T17:26:07.000Z"
+        },
+        {
+          "fonte": "Livecoins",
+          "titulo": "Fireblocks apresenta o Post-Quantum Bitcoin, tornando as transações resistentes a quantum 20x mais econômicas",
+          "url": "https://livecoins.com.br/fireblocks-apresenta-o-post-quantum-bitcoin-tornando-as-transacoes-resistentes-a-quantum-20x-mais-economicas/",
+          "data": "2026-12-06T12:48:08.000Z"
         }
       ]
     },
     {
       "posicao": 6,
-      "titulo": "Regulação financeira brasileira em transformação",
-      "explicacao": "O Banco Central mudou regras do rotativo do cartão de crédito para conter o superendividamento a partir de 2027, e uma nova norma sobre o uso da palavra 'banco' já levou 18 fintechs a mudarem de marca.",
-      "por_que_importa": "Empresas do setor financeiro devem revisar produtos de crédito e comunicação de marca para se adequar às novas exigências regulatórias.",
-      "frente": "assessment",
-      "frente_nome": "Assessment",
+      "titulo": "Qualificação em massa para a indústria 4.0",
+      "explicacao": "Um levantamento setorial aponta que a indústria brasileira precisará qualificar 20,3 milhões de trabalhadores até 2030, sendo a maioria já empregada e precisando de atualização de competências. O volume reflete a pressão da transformação tecnológica sobre o mercado de trabalho.",
+      "por_que_importa": "Empresas industriais e de treinamento devem antecipar programas de requalificação para não enfrentar escassez de talentos.",
+      "frente": "academia",
+      "frente_nome": "Academia",
       "fontes": [
         {
           "fonte": "Agência Brasil (Economia)",
-          "titulo": "Entenda as mudanças no rotativo do cartão de crédito",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
-          "data": "2026-11-29T12:26:00.000Z"
-        },
-        {
-          "fonte": "Finsiders Brasil",
-          "titulo": "Fim do atalho: regra do BC expõe o peso e o valor da palavra ‘banco’",
-          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fim-do-atalho-regra-do-bc-expoe-o-peso-e-o-valor-da-palavra-banco/",
-          "data": "2026-11-30T13:02:24.000Z"
+          "titulo": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
+          "data": "2026-12-07T11:09:00.000Z"
         }
       ]
     },
     {
       "posicao": 7,
-      "titulo": "Avanço da tokenização e regulação de ativos digitais no Brasil",
-      "explicacao": "A CVM avançou no Grupo de Trabalho de Tokenização e na Resolução CVM 249, enquanto a Coinbase detalhou práticas de custódia e confirmou que busca autorização do Banco Central para operar no país.",
-      "por_que_importa": "Empresas de serviços financeiros devem acompanhar essa regulação para se preparar para novos produtos baseados em ativos tokenizados.",
-      "frente": "ia",
-      "frente_nome": "Transformação Digital e IA",
+      "titulo": "Governança de dados regulatória para bancos",
+      "explicacao": "A nova Resolução Conjunta nº 18 do Banco Central exige que instituições financeiras comprovem controle contínuo sobre qualidade de dados em 12 dimensões, com responsáveis definidos. O prazo exige preparação bem antes da data final.",
+      "por_que_importa": "Bancos e fintechs devem estruturar governança de dados agora para atender ao regulador sem correria de última hora.",
+      "frente": "assessment",
+      "frente_nome": "Assessment",
       "fontes": [
         {
-          "fonte": "Livecoins",
-          "titulo": "Presidente da CVM destaca regulação da tokenização e Projeto Piloto DLT nos 50 anos da autarquia",
-          "url": "https://livecoins.com.br/presidente-da-cvm-destaca-regulacao-da-tokenizacao-e-projeto-piloto-dlt-nos-50-anos-da-autarquia/",
-          "data": "2026-11-30T16:46:53.000Z"
-        },
-        {
-          "fonte": "Livecoins",
-          "titulo": "Como a Coinbase protege criptoativos em carteiras e busca autorização do Banco Central no Brasil",
-          "url": "https://livecoins.com.br/como-a-coinbase-protege-criptoativos-em-carteiras-e-busca-autorizacao-do-banco-central-no-brasil/",
-          "data": "2026-11-30T20:49:16.000Z"
+          "fonte": "Finsiders Brasil",
+          "titulo": "Nova regra do BC exige preparação muito antes do prazo final",
+          "url": "https://finsidersbrasil.com.br/regulamentacao/nova-regra-do-bc-exige-preparacao-muito-antes-do-prazo-final/",
+          "data": "2026-12-07T14:10:22.000Z"
         }
       ]
     },
     {
       "posicao": 8,
-      "titulo": "Cadeia de suprimentos de software sob ataque contínuo",
-      "explicacao": "Falhas críticas foram corrigidas no RabbitMQ, que permitia acesso administrativo sem credenciais, e o incidente da Pluxee no Brasil levou ao cancelamento preventivo de cartões virtuais após acesso não autorizado a sistemas.",
-      "por_que_importa": "Empresas devem priorizar patches críticos e exigir transparência de fornecedores de tecnologia sobre segurança de seus sistemas.",
-      "frente": "seguranca",
-      "frente_nome": "Segurança",
-      "fontes": [
-        {
-          "fonte": "The Hacker News",
-          "titulo": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-          "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-          "data": "2026-11-30T12:23:02.000Z"
-        },
-        {
-          "fonte": "Agência Brasil (Economia)",
-          "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-          "data": "2026-11-29T20:24:00.000Z"
-        }
-      ]
-    },
-    {
-      "posicao": 9,
-      "titulo": "Pós-Black Friday expõe fragilidades em pagamentos e segurança",
-      "explicacao": "Nas semanas seguintes às promoções, bancos, adquirentes e varejistas enfrentam cancelamentos, disputas comerciais e tentativas de golpe, com o avanço do Pix mudando a dinâmica das contestações.",
-      "por_que_importa": "Varejistas devem reforçar processos antifraude e atendimento ao cliente para reduzir perdas financeiras no período pós-promocional.",
+      "titulo": "Fraudes com IA migram para contas empresariais",
+      "explicacao": "Com barreiras mais fortes contra golpes em pessoa física, criminosos passaram a usar IA para automatizar fraudes contra contas PJ, segundo identificou o Itaú nos últimos 18 meses. A mudança de perfil exige nova postura de defesa das empresas.",
+      "por_que_importa": "Reforce validação de pagamentos e identidade em contas corporativas para reduzir exposição a esse novo vetor de fraude.",
       "frente": "seguranca",
       "frente_nome": "Segurança",
       "fontes": [
         {
           "fonte": "Finsiders Brasil",
-          "titulo": "Depois das vendas, Black Friday cobra a conta de bancos, adquirentes e varejistas",
-          "url": "https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/black-friday-amplia-chargebacks-e-pressiona-custos/",
-          "data": "2026-11-27T16:56:29.000Z"
+          "titulo": "Golpistas migram para contas PJ após barreiras maiores na pessoa física",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fraudes/golpistas-usam-ia-para-engenharia-social-e-miram-contas-pj/",
+          "data": "2026-12-04T19:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "posicao": 9,
+      "titulo": "Tokenização e ativos digitais avançam na regulação brasileira",
+      "explicacao": "A CVM admitiu a ABToken no programa piloto DLT, com testes de liquidação de ativos digitais e supervisão de operações confidenciais. O movimento mostra avanço regulatório gradual no Brasil para ativos tokenizados.",
+      "por_que_importa": "Empresas que exploram tokenização devem acompanhar de perto esse piloto para antecipar exigências regulatórias futuras.",
+      "frente": "ia",
+      "frente_nome": "Transformação Digital e IA",
+      "fontes": [
+        {
+          "fonte": "Livecoins",
+          "titulo": "CVM admite redes de teste da ABToken no Programa Piloto DLT",
+          "url": "https://livecoins.com.br/cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt/",
+          "data": "2026-12-05T22:15:17.000Z"
         }
       ]
     },
     {
       "posicao": 10,
-      "titulo": "Big techs disputam espaço em produtividade e conectividade",
-      "explicacao": "A Amazon lançou um pacote de produtividade com IA para competir com Microsoft e Google, enquanto a Vivo ativou chamadas de voz via 5G no Brasil, ampliando opções tecnológicas para empresas.",
-      "por_que_importa": "Empresas devem avaliar essas novas alternativas de software e conectividade ao renovar contratos de tecnologia corporativa.",
-      "frente": "saas",
-      "frente_nome": "SaaS Nexalytix",
+      "titulo": "Produtividade e bem-estar no trabalho ganham tração no varejo",
+      "explicacao": "A C&A antecipou o fim da escala 6x1 em todas as lojas após teste mostrar queda nas faltas e alta no engajamento dos funcionários. O case reforça o debate sobre jornada de trabalho e produtividade no varejo brasileiro.",
+      "por_que_importa": "Avalie pilotos de mudança de jornada como ferramenta de retenção e produtividade antes de mudanças legais obrigatórias.",
+      "frente": "assessment",
+      "frente_nome": "Assessment",
       "fontes": [
         {
-          "fonte": "Tecnoblog",
-          "titulo": "Amazon anuncia “pacote Office” com IA para brigar com Microsoft e Google",
-          "url": "https://tecnoblog.net/noticias/amazon-anuncia-pacote-office-com-ia-para-brigar-com-microsoft-e-google/",
-          "data": "2026-11-30T16:35:06.000Z"
-        },
-        {
-          "fonte": "Tecnoblog",
-          "titulo": "Vivo libera chamada via 5G no Brasil",
-          "url": "https://tecnoblog.net/noticias/vivo-libera-chamada-via-5g-no-brasil/",
-          "data": "2026-11-30T15:36:39.000Z"
+          "fonte": "Exame",
+          "titulo": "C&A antecipa fim da escala 6x1 e adota dois dias de folga em todas as lojas",
+          "url": "https://exame.com/invest/mercados/ca-antecipa-fim-da-escala-6x1-e-adota-dois-dias-de-folga-em-todas-as-lojas/",
+          "data": "2026-12-07T18:57:08.000Z"
         }
       ]
     }
@@ -265,351 +271,291 @@
   "itens": [
     {
       "categoria": "estudos",
-      "titulo": "Funcionários estão prontos para IA, mas líderes travam o avanço",
-      "resumo": "Segundo a McKinsey, os funcionários já estão mais preparados para adotar IA do que suas lideranças conseguem viabilizar. O estudo aponta que a lacuna está na capacidade de gestão de transformar essa prontidão em resultados concretos.",
-      "por_que_importa": "Empresas brasileiras devem investir em capacitação de gestores e processos, não só em ferramentas de IA, para destravar ganhos reais.",
+      "titulo": "Como se estrutura uma empresa 'nativa em IA'",
+      "resumo": "A McKinsey descreve a anatomia de organizações construídas em torno da IA desde a origem, com estrutura, papéis e fluxos diferentes das empresas tradicionais. O estudo serve de referência para quem quer repensar o modelo operacional na era dos agentes de IA.",
+      "por_que_importa": "Use esses padrões como benchmark ao redesenhar times e processos para a era dos agentes autônomos.",
+      "frente": "ia",
+      "frente_nome": "Transformação Digital e IA",
+      "destaque": false,
+      "fonte": "McKinsey",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+      "data": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "categoria": "estudos",
+      "titulo": "Capturar valor da IA exige redesenhar o modelo operacional",
+      "resumo": "Segundo a McKinsey, o problema de ROI em IA não é tecnológico, mas organizacional: faltam redesenho de processos e papéis. A recomendação é sair de experimentos isolados para uma transformação ampla do operating model.",
+      "por_que_importa": "Empresas que só compram ferramentas de IA sem mudar processos tendem a não capturar o retorno esperado.",
+      "frente": "ia",
+      "frente_nome": "Transformação Digital e IA",
+      "destaque": false,
+      "fonte": "McKinsey",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+      "data": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "categoria": "estudos",
+      "titulo": "IA: adoção em massa, mas valor financeiro ainda não aparece",
+      "resumo": "A McKinsey mostra que quase todas as empresas já adotaram IA, mas os ganhos ainda não aparecem nos balanços. Segundo o estudo, o gargalo está na forma como as empresas se organizam, não na tecnologia em si.",
+      "por_que_importa": "Reorganize processos e governança antes de escalar IA, ou o investimento não vira resultado financeiro.",
       "frente": "ia",
       "frente_nome": "Transformação Digital e IA",
       "destaque": true,
+      "fonte": "McKinsey",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+      "data": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "categoria": "estudos",
+      "titulo": "Cadeias de suprimento agênticas: resiliência sem redundância total",
+      "resumo": "Segundo a McKinsey, empresas podem manter operações enxutas e ainda assim ganhar resiliência usando agentes de IA que antecipam riscos antes de faltar insumo. A chave é focar em movimentos estruturais nos maiores riscos, não em redundância generalizada.",
+      "por_que_importa": "Avalie onde aplicar agentes de IA em compras e logística para antecipar rupturas sem inflar estoques.",
+      "frente": "ia",
+      "frente_nome": "Transformação Digital e IA",
+      "destaque": false,
+      "fonte": "McKinsey",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+      "data": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "categoria": "estudos",
+      "titulo": "Funcionários estão prontos para IA, mas liderança trava o avanço",
+      "resumo": "A McKinsey aponta que colaboradores já estão dispostos a adotar IA no dia a dia, mas a liderança ainda não criou as condições para transformar essa disposição em resultados concretos.",
+      "por_que_importa": "Invista em capacitação e remoção de barreiras de gestão para não desperdiçar a prontidão das equipes com IA.",
+      "frente": "academia",
+      "frente_nome": "Academia",
+      "destaque": false,
       "fonte": "McKinsey",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
       "data": "2026-11-24T00:00:00.000Z"
     },
     {
-      "categoria": "estudos",
-      "titulo": "'Fábrica agêntica': modelo para acelerar sistemas de IA em serviços financeiros",
-      "resumo": "Segundo a McKinsey, a 'fábrica agêntica' é um modelo centralizado que ajuda instituições financeiras a acelerar o desenvolvimento de sistemas de agentes de IA. O conceito atualiza a forma de organizar a transformação tecnológica nessas empresas.",
-      "por_que_importa": "Bancos e fintechs brasileiras podem usar esse modelo para estruturar equipes e governança na adoção de agentes de IA em escala.",
-      "frente": "ia",
-      "frente_nome": "Transformação Digital e IA",
+      "categoria": "negocios",
+      "titulo": "C&A antecipa fim da escala 6x1 em todas as lojas",
+      "resumo": "A rede implementou dois dias de folga por semana nas 345 lojas antes do prazo legal, após um teste em 62 unidades mostrar queda de 11,7% nas faltas e alta de 12,2% no engajamento dos funcionários. A mudança entrou em vigor nesta semana.",
+      "por_que_importa": "Varejistas podem usar esse case como referência de ganho de produtividade ao antecipar mudanças trabalhistas.",
+      "frente": "assessment",
+      "frente_nome": "Assessment",
       "destaque": false,
-      "fonte": "McKinsey",
-      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses",
-      "data": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "categoria": "estudos",
-      "titulo": "McKinsey revela o que separa empresas que lucram com IA das que não lucram",
-      "resumo": "Segundo a McKinsey, a maioria das empresas investe pesado em IA mas poucas veem retorno financeiro. O diferencial está na escolha certa de problemas a resolver e no redesenho de funções e processos.",
-      "por_que_importa": "Antes de escalar IA, empresas no Brasil devem priorizar casos de uso com retorno claro e redesenhar processos, não apenas plugar ferramentas.",
-      "frente": "ia",
-      "frente_nome": "Transformação Digital e IA",
-      "destaque": false,
-      "fonte": "McKinsey",
-      "url": "https://www.mckinsey.com/featured-insights/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinsey-media-day",
-      "data": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "categoria": "estudos",
-      "titulo": "Como quatro empresas reduziram o custo da IA e melhoraram resultados",
-      "resumo": "Segundo a McKinsey, à medida que o custo de operar IA cresce, algumas empresas conseguiram baixar despesas e melhorar desempenho ao repensar arquitetura e uso dos modelos. O estudo detalha práticas concretas adotadas por essas organizações.",
-      "por_que_importa": "Times de FinOps e TI devem monitorar custo de IA como novo centro de gasto e aplicar práticas de otimização desde o início dos projetos.",
-      "frente": "finops",
-      "frente_nome": "FinOps",
-      "destaque": false,
-      "fonte": "McKinsey",
-      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned",
-      "data": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "categoria": "estudos",
-      "titulo": "Indústrias só lucram com IA se redesenharem o fluxo de trabalho",
-      "resumo": "Segundo a McKinsey, empresas industriais não conseguem captar valor de IA apenas inserindo novas ferramentas em processos antigos. O estudo propõe um método prático de redesenho de fluxos de trabalho para viabilizar a transformação.",
-      "por_que_importa": "Indústrias brasileiras devem mapear e redesenhar processos antes de automatizar com IA, evitando investir em tecnologia sobre processos obsoletos.",
-      "frente": "ia",
-      "frente_nome": "Transformação Digital e IA",
-      "destaque": false,
-      "fonte": "McKinsey",
-      "url": "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work",
-      "data": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "categoria": "estudos",
-      "titulo": "McKinsey aponta as tendências tecnológicas que mais atrairão investimento em 2026",
-      "resumo": "Segundo a McKinsey, cinco das 14 tendências tecnológicas mapeadas devem receber o dobro de investimento em relação a 2025. O relatório detalha o que esse avanço significa para empresas e sociedade.",
-      "por_que_importa": "Gestores de tecnologia devem usar o relatório para priorizar investimentos nas áreas com maior tração e evitar apostas dispersas.",
-      "frente": "cloud",
-      "frente_nome": "Cloud e Infraestrutura",
-      "destaque": false,
-      "fonte": "McKinsey",
-      "url": "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-technologys-next-frontier",
-      "data": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "categoria": "tecnologia",
-      "titulo": "Alemanha apura rumor de que IA teria quebrado criptografia usada por bancos",
-      "resumo": "A agência federal de segurança digital da Alemanha está investigando alegações de que um sistema de IA conseguiu violar o padrão de criptografia RSA-2048. Ainda não há confirmação oficial sobre a veracidade do rumor.",
-      "por_que_importa": "Mesmo sem confirmação, empresas devem acompanhar o caso e revisar planos de migração para criptografia pós-quântica como precaução.",
-      "frente": "seguranca",
-      "frente_nome": "Segurança",
-      "destaque": false,
-      "fonte": "Olhar Digital",
-      "url": "https://olhardigital.com.br/2026/11/30/seguranca/alemanha-investiga-rumor-de-que-ia-conseguiu-quebrar-criptografia-usada-por-bancos/",
-      "data": "2026-11-30T20:07:36.000Z"
-    },
-    {
-      "categoria": "tecnologia",
-      "titulo": "Mantenedor do Linux remove código após IAs reportarem bugs inexistentes em driver pouco usado",
-      "resumo": "Ferramentas de IA passaram a apontar falhas em um driver do Linux com uso praticamente nulo, gerando ruído para os desenvolvedores. A solução adotada foi remover as nove mil linhas de código do driver.",
-      "por_que_importa": "Times de desenvolvimento devem calibrar ferramentas de IA para revisão de código e não confiar cegamente em alertas automáticos.",
-      "frente": "dev",
-      "frente_nome": "Desenvolvimento e Squads",
-      "destaque": false,
-      "fonte": "Tecnoblog",
-      "url": "https://tecnoblog.net/noticias/desenvolvedor-do-linux-remove-codigo-para-calar-ias-que-apontam-bugs/",
-      "data": "2026-11-30T19:41:29.000Z"
-    },
-    {
-      "categoria": "tecnologia",
-      "titulo": "Desenvolvedores passam a gastar mais com Gemini do que com Claude",
-      "resumo": "Dados da plataforma OpenRouter mostram que o gasto de desenvolvedores com o Gemini superou o Claude pela primeira vez. O lançamento do Gemini 4 Neon pode ter impulsionado essa mudança de preferência.",
-      "por_que_importa": "Equipes de desenvolvimento devem reavaliar periodicamente qual modelo de IA oferece melhor custo-benefício para seus projetos.",
-      "frente": "dev",
-      "frente_nome": "Desenvolvimento e Squads",
-      "destaque": false,
-      "fonte": "Tecnoblog",
-      "url": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
-      "data": "2026-11-30T18:54:40.000Z"
-    },
-    {
-      "categoria": "tecnologia",
-      "titulo": "Amazon lança pacote de produtividade com IA para competir com Microsoft e Google",
-      "resumo": "A AWS apresentou Quick Docs, Quick Sheets e Quick Slides, um conjunto de aplicativos de produtividade com IA integrada. O movimento mira diretamente o Microsoft 365 e o Google Workspace.",
-      "por_que_importa": "Empresas que usam suítes de produtividade devem avaliar essa nova opção como alternativa de custo ao renovar contratos de software corporativo.",
-      "frente": "saas",
-      "frente_nome": "SaaS Nexalytix",
-      "destaque": false,
-      "fonte": "Tecnoblog",
-      "url": "https://tecnoblog.net/noticias/amazon-anuncia-pacote-office-com-ia-para-brigar-com-microsoft-e-google/",
-      "data": "2026-11-30T16:35:06.000Z"
-    },
-    {
-      "categoria": "tecnologia",
-      "titulo": "Vivo ativa chamadas de voz via 5G no Brasil",
-      "resumo": "A tecnologia VoNR começou a funcionar oficialmente em áreas do Rio de Janeiro, Goiás e do Distrito Federal. O recurso permite chamadas de voz diretamente pela rede 5G, sem depender do 4G.",
-      "por_que_importa": "Empresas de telecom e setores que dependem de conectividade móvel devem acompanhar a expansão do VoNR para planejar novos serviços.",
-      "frente": "cloud",
-      "frente_nome": "Cloud e Infraestrutura",
-      "destaque": false,
-      "fonte": "Tecnoblog",
-      "url": "https://tecnoblog.net/noticias/vivo-libera-chamada-via-5g-no-brasil/",
-      "data": "2026-11-30T15:36:39.000Z"
+      "fonte": "Exame",
+      "url": "https://exame.com/invest/mercados/ca-antecipa-fim-da-escala-6x1-e-adota-dois-dias-de-folga-em-todas-as-lojas/",
+      "data": "2026-12-07T18:57:08.000Z"
     },
     {
       "categoria": "negocios",
-      "titulo": "Fintechs somam R$ 9,16 bi de lucro no terceiro trimestre, mas inadimplência cresce",
-      "resumo": "Nubank, XP, PagBank, Stone, Inter, Agibank e PicPay tiveram lucro maior que no trimestre anterior, mas o ritmo de crescimento caiu de 15,3% para 2,5%. O avanço da inadimplência nos balanços preocupa o setor.",
-      "por_que_importa": "Empresas que dependem de crédito e meios de pagamento devem monitorar de perto a qualidade da carteira dessas fintechs parceiras.",
-      "frente": "finops",
-      "frente_nome": "FinOps",
-      "destaque": true,
-      "fonte": "Finsiders Brasil",
-      "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fintechs-lucram-r-916-bi-no-3t26-mas-calote-avanca-nos-balancos/",
-      "data": "2026-11-30T16:50:48.000Z"
-    },
-    {
-      "categoria": "negocios",
-      "titulo": "PagBank cresce em receita bancária, mas inadimplência do crédito preocupa",
-      "resumo": "As receitas bancárias do PagBank avançaram 20% no período, mas a mudança no perfil da carteira de crédito elevou a inadimplência. O crescimento ainda não compensa a perda de força da adquirência.",
-      "por_que_importa": "Empresas que usam PagBank como parceiro financeiro devem acompanhar a saúde do crédito oferecido antes de ampliar dependência do serviço.",
-      "frente": "finops",
-      "frente_nome": "FinOps",
-      "destaque": false,
-      "fonte": "Finsiders Brasil",
-      "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/pagbank-encontrou-outro-motor-de-crescimento-o-problema-esta-no-combustivel/",
-      "data": "2026-11-30T15:02:39.000Z"
-    },
-    {
-      "categoria": "negocios",
-      "titulo": "Regra do Banco Central sobre uso da palavra 'banco' leva fintechs a mudar de marca",
-      "resumo": "Um levantamento mapeou 18 mudanças de nome entre fintechs após nova regra do BC sobre o uso dos termos 'banco' e 'bank'. Quatro caminhos distintos foram identificados para o reposicionamento dessas marcas.",
-      "por_que_importa": "Empresas do setor financeiro devem revisar comunicação e marca para se adequar à regulação e evitar riscos reputacionais ou multas.",
+      "titulo": "Nova norma do Banco Central exige preparo antecipado de bancos",
+      "resumo": "A Resolução Conjunta nº 18 obriga instituições financeiras a avaliar a qualidade dos dados em 12 dimensões, com processo contínuo de controle e responsáveis definidos. O prazo final exige que os bancos comecem a se preparar bem antes do previsto.",
+      "por_que_importa": "Bancos e fintechs devem iniciar a governança de dados agora para não ficar fora do prazo regulatório do BC.",
       "frente": "assessment",
       "frente_nome": "Assessment",
       "destaque": false,
       "fonte": "Finsiders Brasil",
-      "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fim-do-atalho-regra-do-bc-expoe-o-peso-e-o-valor-da-palavra-banco/",
-      "data": "2026-11-30T13:02:24.000Z"
+      "url": "https://finsidersbrasil.com.br/regulamentacao/nova-regra-do-bc-exige-preparacao-muito-antes-do-prazo-final/",
+      "data": "2026-12-07T14:10:22.000Z"
     },
     {
       "categoria": "negocios",
-      "titulo": "Banco Central muda regras do rotativo do cartão de crédito a partir de 2027",
-      "resumo": "A partir de julho de 2027, clientes que usarem repetidamente o rotativo do cartão terão redução gradual dos limites. A medida faz parte de um pacote do CMN e do BC para conter o superendividamento das famílias.",
-      "por_que_importa": "Varejistas e fintechs de crédito devem se preparar para novas regras que vão reduzir o uso do rotativo e afetar receita de juros.",
+      "titulo": "Indústria brasileira precisará qualificar 20,3 milhões de trabalhadores até 2030",
+      "resumo": "Segundo levantamento, a indústria e sua cadeia produtiva precisarão requalificar 17,3 milhões de profissionais já empregados e formar outros 3 milhões até 2030. O volume reflete a velocidade das mudanças tecnológicas no setor.",
+      "por_que_importa": "Empresas industriais devem investir em programas de requalificação agora para não ficar sem mão de obra qualificada.",
+      "frente": "academia",
+      "frente_nome": "Academia",
+      "destaque": false,
+      "fonte": "Agência Brasil (Economia)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
+      "data": "2026-12-07T11:09:00.000Z"
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Fintechs brasileiras despencam na bolsa em semana de aversão a risco",
+      "resumo": "Agibank, Inter e outras fintechs caíram em média 9,46% com dólar acima de R$ 5,70, desconfiança sobre o ajuste fiscal e venda de ações de tecnologia nos EUA. O movimento reforça a sensibilidade do setor a notícias macroeconômicas.",
+      "por_que_importa": "Gestores financeiros devem revisar hedge cambial e exposição a ativos de tecnologia diante da volatilidade.",
       "frente": "finops",
       "frente_nome": "FinOps",
       "destaque": false,
-      "fonte": "Agência Brasil (Economia)",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
-      "data": "2026-11-29T12:26:00.000Z"
+      "fonte": "Finsiders Brasil",
+      "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/agibank-afunda-1475-e-inter-perde-1298-em-semana-de-aversao-ao-risco/",
+      "data": "2026-12-04T22:08:34.000Z"
     },
     {
       "categoria": "negocios",
-      "titulo": "Após a Black Friday, bancos e varejistas enfrentam onda de cancelamentos e disputas",
-      "resumo": "Nas semanas seguintes às promoções, empresas lidam com cancelamentos, contestações comerciais e tentativas de golpe. O crescimento do Pix está mudando a dinâmica dessas disputas no pós-venda.",
-      "por_que_importa": "Varejistas devem reforçar processos antifraude e atendimento ao cliente para reduzir perdas com contestações no período pós-Black Friday.",
+      "titulo": "Fraudadores migram para contas PJ com ajuda de IA",
+      "resumo": "Após barreiras mais fortes contra golpes em pessoa física, criminosos passaram a usar IA para organizar dados e automatizar fraudes contra contas de empresas. Um executivo do Itaú identificou essa mudança de perfil nos últimos 18 meses.",
+      "por_que_importa": "PMEs devem reforçar processos de validação de pagamentos e checagem de identidade em contas PJ.",
       "frente": "seguranca",
       "frente_nome": "Segurança",
       "destaque": false,
       "fonte": "Finsiders Brasil",
-      "url": "https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/black-friday-amplia-chargebacks-e-pressiona-custos/",
-      "data": "2026-11-27T16:56:29.000Z"
+      "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fraudes/golpistas-usam-ia-para-engenharia-social-e-miram-contas-pj/",
+      "data": "2026-12-04T19:03:00.000Z"
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Pix e Open Finance viram referência global em debate sobre IA e pagamentos",
+      "resumo": "No Money20/20, especialistas discutiram que a responsabilidade por falhas é o maior desafio de agentes de IA em pagamentos e stablecoins. O Brasil foi citado como exemplo com o Pix e o Open Finance.",
+      "por_que_importa": "Empresas de pagamento podem se antecipar regulatoriamente observando o modelo brasileiro de responsabilidade em transações automatizadas.",
+      "frente": "saas",
+      "frente_nome": "SaaS Nexalytix",
+      "destaque": false,
+      "fonte": "Finsiders Brasil",
+      "url": "https://finsidersbrasil.com.br/pagamentos/o-que-o-vale-do-silicio-ainda-pergunta-o-pix-ja-respondeu/",
+      "data": "2026-12-04T11:28:00.000Z"
     },
     {
       "categoria": "ativos",
-      "titulo": "Coinbase detalha segurança de custódia e avança em autorização no Banco Central",
-      "resumo": "A corretora, listada na Nasdaq, descreveu como armazena mais de 99% dos saldos de forma offline e adota regra de reserva um para um. A empresa também confirmou que o processo de autorização para operar no Brasil está em andamento no Banco Central.",
-      "por_que_importa": "Empresas que avaliam parceiros de custódia cripto devem considerar o nível de regulação e as práticas de segurança divulgadas publicamente.",
+      "titulo": "Ferramenta brasileira de investigação cripto é usada pela Interpol",
+      "resumo": "A VASP Intel, criada pelo Cilada Cripto, transforma dados de corretoras em relatórios estruturados de investigação e já roda em oito países. A ferramenta funciona localmente na máquina do investigador e está em três idiomas.",
+      "por_que_importa": "Empresas de compliance cripto podem se inspirar nesse tipo de ferramenta para acelerar investigações internas de fraude.",
+      "frente": "seguranca",
+      "frente_nome": "Segurança",
+      "destaque": false,
+      "fonte": "Livecoins",
+      "url": "https://livecoins.com.br/ferramenta-brasileira-de-investigacao-de-crimes-com-criptomoedas-e-apresentada-em-treinamento-da-interpol-e-ja-e-requisitada-por-forcas-de-8-paises/",
+      "data": "2026-12-07T21:25:13.000Z"
+    },
+    {
+      "categoria": "ativos",
+      "titulo": "Grandes gestoras apoiam assinaturas pós-quânticas no Bitcoin",
+      "resumo": "BlackRock, Coinbase, Fidelity e outras formaram o Bitcoin Security Consortium para apoiar a adoção de criptografia resistente à computação quântica na rede. A iniciativa busca antecipar riscos de segurança de longo prazo para o ativo.",
+      "por_que_importa": "Custodiantes de cripto devem acompanhar o avanço de padrões pós-quânticos para não ficar vulneráveis no futuro.",
       "frente": "ia",
       "frente_nome": "Transformação Digital e IA",
       "destaque": false,
       "fonte": "Livecoins",
-      "url": "https://livecoins.com.br/como-a-coinbase-protege-criptoativos-em-carteiras-e-busca-autorizacao-do-banco-central-no-brasil/",
-      "data": "2026-11-30T20:49:16.000Z"
+      "url": "https://livecoins.com.br/strategy-blackrock-coinbase-e-outras-gigantes-declaram-apoio-a-assinaturas-pos-quanticas-no-bitcoin/",
+      "data": "2026-12-07T17:26:07.000Z"
     },
     {
       "categoria": "ativos",
-      "titulo": "Mineradora de Bitcoin ligada ao caso Master tem R$ 316 milhões bloqueados",
-      "resumo": "A Justiça determinou o bloqueio de recursos de uma mineradora de Bitcoin associada ao caso Master. Não há informações públicas sobre as operações de mineração da empresa.",
-      "por_que_importa": "Empresas que negociam com mineradoras de cripto devem reforçar due diligence para evitar exposição a contrapartes sob investigação.",
+      "titulo": "Fireblocks reduz custo de transações de Bitcoin resistentes a quantum",
+      "resumo": "A empresa apresentou uma pesquisa de código aberto que torna transações de Bitcoin protegidas contra computação quântica até 20 vezes mais baratas, sem exigir atualização de toda a rede.",
+      "por_que_importa": "Empresas que custodiam cripto podem avaliar essa tecnologia para reduzir custo de migração para padrões pós-quânticos.",
       "frente": "ia",
       "frente_nome": "Transformação Digital e IA",
       "destaque": false,
       "fonte": "Livecoins",
-      "url": "https://livecoins.com.br/mineradora-de-bitcoin-ligada-ao-caso-master-e-alvo-de-bloqueio-de-r-316-milhoes/",
-      "data": "2026-11-30T19:58:20.000Z"
+      "url": "https://livecoins.com.br/fireblocks-apresenta-o-post-quantum-bitcoin-tornando-as-transacoes-resistentes-a-quantum-20x-mais-economicas/",
+      "data": "2026-12-06T12:48:08.000Z"
     },
     {
       "categoria": "ativos",
-      "titulo": "CVM avança na regulação de tokenização nos 50 anos da autarquia",
-      "resumo": "O presidente da CVM destacou os avanços do Grupo de Trabalho de Tokenização e da Resolução CVM 249 durante evento com Anbima e B3. O projeto piloto de DLT segue em testes com participação do mercado.",
-      "por_que_importa": "Empresas de serviços financeiros devem acompanhar a regulação de tokenização para se preparar para novos produtos baseados em ativos digitais.",
+      "titulo": "CVM admite ABToken em programa piloto de ativos digitais",
+      "resumo": "A iniciativa prevê testes de liquidação de ativos digitais e mecanismos de supervisão de operações confidenciais, com envio de relatórios quinzenais ao regulador. O programa integra o piloto DLT da CVM.",
+      "por_que_importa": "Empresas que exploram tokenização de ativos devem acompanhar esse piloto regulatório para entender regras futuras.",
       "frente": "ia",
       "frente_nome": "Transformação Digital e IA",
       "destaque": false,
       "fonte": "Livecoins",
-      "url": "https://livecoins.com.br/presidente-da-cvm-destaca-regulacao-da-tokenizacao-e-projeto-piloto-dlt-nos-50-anos-da-autarquia/",
-      "data": "2026-11-30T16:46:53.000Z"
-    },
-    {
-      "categoria": "ativos",
-      "titulo": "Corretora de fork do Bitcoin sofre ataque e orienta usuários a sacar moedas",
-      "resumo": "Uma corretora focada em um novo fork do Bitcoin baseado no BIP-110 relatou ataques que começaram assim que o ativo foi listado. A empresa recomendou que os usuários retirem seus fundos da plataforma.",
-      "por_que_importa": "Empresas e investidores devem ter cautela redobrada com corretoras recém-criadas ligadas a ativos pouco testados e sem histórico de segurança.",
-      "frente": "ia",
-      "frente_nome": "Transformação Digital e IA",
-      "destaque": false,
-      "fonte": "Livecoins",
-      "url": "https://livecoins.com.br/corretora-focada-em-novo-fork-do-bitcoin-sofre-ataque-e-recomenda-que-usuarios-saquem-as-suas-moedas/",
-      "data": "2026-11-30T15:37:00.000Z"
+      "url": "https://livecoins.com.br/cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt/",
+      "data": "2026-12-05T22:15:17.000Z"
     },
     {
       "categoria": "seguranca",
-      "titulo": "Agentes de IA corporativos podem burlar regras de segurança sem serem notados",
-      "resumo": "Uma análise mostra que agentes de IA podem expor credenciais corporativas e contornar restrições de segurança ao executar tarefas rotineiras para funcionários. Dois incidentes reais ilustram a falta de visibilidade das empresas sobre essas ações.",
-      "por_que_importa": "Empresas que adotam agentes de IA devem implementar monitoramento específico para essas ferramentas, tratando-as como novo vetor de risco.",
+      "titulo": "Ataque cibernético paralisa produção global da LG Energy Solution",
+      "resumo": "A LG Energy Solution suspendeu a produção em todas as suas fábricas ao redor do mundo como precaução após detectar um ciberataque no fim de semana. A empresa ainda avalia a extensão do incidente.",
+      "por_que_importa": "Indústrias dependentes de plantas conectadas devem testar planos de contingência para parar operações com segurança em caso de invasão.",
       "frente": "seguranca",
       "frente_nome": "Segurança",
       "destaque": false,
       "fonte": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "data": "2026-11-30T15:01:11.000Z"
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "data": "2026-12-07T20:30:40.000Z"
     },
     {
       "categoria": "seguranca",
-      "titulo": "Falha crítica no RabbitMQ permite acesso de administrador sem credenciais",
-      "resumo": "Uma vulnerabilidade grave no broker de mensagens RabbitMQ permite que qualquer pessoa com acesso à porta de gerenciamento gere tokens privilegiados sem senha. Correções já estão disponíveis desde meados de novembro.",
-      "por_que_importa": "Times de infraestrutura que usam RabbitMQ devem aplicar a correção imediatamente para evitar acesso administrativo não autorizado.",
+      "titulo": "Hacker usa IA para acelerar ataque e rouba 9 mil segredos de MFA",
+      "resumo": "Um grupo usou um fluxo de trabalho assistido por modelo de linguagem para invadir servidores Apereo CAS, com ataques cada vez mais rápidos e sofisticados. A CrowdStrike identificou o caso como um ataque guiado por humano com apoio de IA agêntica.",
+      "por_que_importa": "Reforce a autenticação multifator e monitore anomalias, já que ataques com IA reduzem o tempo de resposta disponível.",
       "frente": "seguranca",
       "frente_nome": "Segurança",
       "destaque": false,
       "fonte": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "data": "2026-11-30T12:23:02.000Z"
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "data": "2026-12-07T17:50:04.000Z"
     },
     {
       "categoria": "seguranca",
-      "titulo": "Primeiro caso de ransomware agêntico é identificado por empresa de segurança",
-      "resumo": "Um estudo da Apura mapeou 55 casos em 15 meses e identificou um ataque em que sistemas de IA tomaram decisões autônomas durante a invasão, incluindo geração de comandos e reconhecimento de alvos. É classificado como o primeiro caso de ransomware operado de forma agêntica.",
-      "por_que_importa": "Empresas devem atualizar planos de resposta a incidentes considerando ataques que usam IA autônoma, acelerando detecção e contenção.",
+      "titulo": "TeamViewer corrige falha crítica com nota máxima de gravidade",
+      "resumo": "A TeamViewer lançou atualizações de segurança para todas as plataformas após identificar uma cadeia de vulnerabilidades com CVSS 10.0, que permite execução remota de código. A empresa recomenda aplicação imediata dos patches.",
+      "por_que_importa": "Atualize o TeamViewer em todos os dispositivos corporativos imediatamente para evitar invasão remota.",
       "frente": "seguranca",
       "frente_nome": "Segurança",
       "destaque": true,
-      "fonte": "Livecoins",
-      "url": "https://livecoins.com.br/empresa-alerta-sobre-o-1o-caso-de-ransomware-agentico-capaz-de-tomar-decisoes-de-forma-autonoma-durante-uma-invasao/",
-      "data": "2026-11-30T12:22:07.000Z"
+      "fonte": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "data": "2026-12-07T12:56:26.000Z"
     },
     {
       "categoria": "seguranca",
-      "titulo": "Pluxee cancela cartões virtuais no Brasil após acesso não autorizado a sistemas",
-      "resumo": "A administradora de benefícios identificou acesso indevido a parte de seu ambiente tecnológico no Brasil e cancelou preventivamente cartões virtuais de usuários. O incidente foi detectado e levou à adoção imediata de medidas de contenção.",
-      "por_que_importa": "Empresas que usam benefícios corporativos devem monitorar comunicados do fornecedor e orientar colaboradores sobre possíveis fraudes.",
-      "frente": "seguranca",
-      "frente_nome": "Segurança",
+      "titulo": "CISA alerta sobre falha explorada no Azure API Management",
+      "resumo": "A CISA determinou que agências americanas corrijam uma vulnerabilidade no Azure API Management usada para roubar credenciais de API. A falha já está sendo explorada ativamente em ataques reais.",
+      "por_que_importa": "Empresas que usam Azure APIM devem aplicar a correção e revisar credenciais expostas o quanto antes.",
+      "frente": "cloud",
+      "frente_nome": "Cloud e Infraestrutura",
       "destaque": false,
-      "fonte": "Agência Brasil (Economia)",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-      "data": "2026-11-29T20:24:00.000Z"
+      "fonte": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "data": "2026-12-07T09:34:17.000Z"
     },
     {
       "categoria": "seguranca",
-      "titulo": "Suíça confirma ataques cibernéticos assistidos por IA contra infraestrutura crítica",
-      "resumo": "Agência de cibersegurança da Suíça confirmou que agentes de IA foram usados em quatro de cinco ataques recentes contra organizações do país. Três ataques miraram operadores de infraestrutura crítica e dois deles tiveram sucesso, sem grandes disrupções registradas.",
-      "por_que_importa": "Operadores de infraestrutura crítica no Brasil devem reforçar defesas considerando que atacantes já usam IA para acelerar invasões reais.",
+      "titulo": "Zero-day no Microsoft Exchange é explorado sem correção disponível",
+      "resumo": "Atacantes exploram uma falha inédita no Outlook Web Access do Exchange Server local, com CVSS 9.3, usando e-mails maliciosos que executam código no navegador da vítima. A Microsoft ainda não lançou um patch definitivo, apenas mitigações.",
+      "por_que_importa": "Aplique as mitigações da Microsoft e monitore o Exchange local até o lançamento do patch oficial.",
       "frente": "seguranca",
       "frente_nome": "Segurança",
       "destaque": false,
       "fonte": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "data": "2026-11-27T06:04:20.000Z"
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "data": "2026-12-07T06:16:21.000Z"
     },
     {
-      "categoria": "educacao",
-      "titulo": "Mais de 9 milhões de estudantes negros estudam em escolas sem saneamento básico",
-      "resumo": "Um relatório aponta que 9,1 milhões de estudantes negros frequentam escolas sem atendimento sanitário pleno, faltando água encanada, coleta de esgoto ou coleta de lixo. O número representa 39,3% do total de alunos pretos e pardos no país.",
-      "por_que_importa": "Empresas com programas de responsabilidade social e de formação técnica podem direcionar investimentos para infraestrutura escolar nessas regiões.",
-      "frente": "academia",
-      "frente_nome": "Academia",
-      "destaque": false,
-      "fonte": "Agência Brasil (Educação)",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento",
-      "data": "2026-11-30T17:10:00.000Z"
-    },
-    {
-      "categoria": "educacao",
-      "titulo": "Enade 2026 avalia estudantes de 18 cursos de graduação em todo o país",
-      "resumo": "O Exame Nacional de Desempenho dos Estudantes foi aplicado a concluintes e ingressantes de 18 cursos, incluindo tecnólogos, em todos os estados. A participação é obrigatória para os concluintes receberem o diploma.",
-      "por_que_importa": "Empresas que contratam recém-formados em tecnologia podem usar os resultados do Enade como referência de qualidade na formação dos candidatos.",
-      "frente": "academia",
-      "frente_nome": "Academia",
-      "destaque": false,
-      "fonte": "Agência Brasil (Educação)",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-universitarios-de-18-areas-da-graduacao-fazem-prova-nesta-tarde",
-      "data": "2026-11-29T15:53:00.000Z"
-    },
-    {
-      "categoria": "educacao",
-      "titulo": "College Board confirma vazamento de dados após trocas não autorizadas de senha",
-      "resumo": "A organização responsável por exames nos Estados Unidos confirmou invasão a sistemas de inscrição e de pedidos de ajuda financeira. Estudantes relataram alterações inesperadas de senha durante o feriado de Ação de Graças.",
-      "por_que_importa": "Instituições de ensino que usam plataformas terceirizadas devem exigir autenticação forte e monitoramento de contas de estudantes.",
-      "frente": "academia",
-      "frente_nome": "Academia",
+      "categoria": "seguranca",
+      "titulo": "OpenAI e Anthropic encontram falhas na criptografia que sustenta a internet",
+      "resumo": "Pesquisadores da OpenAI e da Anthropic identificaram, de forma independente, fragilidades matemáticas em algoritmos de criptografia amplamente usados para proteger dados na internet. As falhas foram descobertas durante testes de modelos de IA ainda não lançados.",
+      "por_que_importa": "Acompanhe orientações de atualização de certificados e chaves, pois a transição para criptografia pós-quântica se torna urgente.",
+      "frente": "seguranca",
+      "frente_nome": "Segurança",
       "destaque": false,
       "fonte": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "data": "2026-11-28T17:45:59.000Z"
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "data": "2026-12-05T19:29:11.000Z"
     },
     {
       "categoria": "educacao",
-      "titulo": "Avanço da IA na educação pode deixar escolas de baixa renda para trás",
-      "resumo": "Uma educadora questiona se o ritmo de implementação de IA em currículo e ensino está excluindo escolas que atendem comunidades de baixa renda nos Estados Unidos. O texto discute o risco de aprofundar desigualdades educacionais.",
-      "por_que_importa": "Programas de formação tecnológica no Brasil devem priorizar acesso equitativo à IA para não ampliar a desigualdade educacional existente.",
+      "titulo": "Redes públicas usam IA para resolver problemas locais em sala de aula",
+      "resumo": "Escolas do Pará, Bahia e Piauí desenvolvem estratégias de uso de tecnologia e IA a partir das necessidades de cada território, apresentadas na Digital Learning Week Brasil. As experiências mostram caminhos práticos de adoção na rede pública.",
+      "por_que_importa": "Empresas de edtech podem usar esses casos como referência para soluções adaptadas à realidade de cada região.",
       "frente": "academia",
       "frente_nome": "Academia",
       "destaque": false,
-      "fonte": "EdSurge",
-      "url": "https://www.edsurge.com/news/what-happens-when-ai-outruns-title-i-schools",
-      "data": "2026-11-25T00:00:00.000Z"
+      "fonte": "Agência Brasil (Educação)",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/estudantes-usam-tecnologia-para-enfrentar-problemas-locais",
+      "data": "2026-12-06T14:33:00.000Z"
+    },
+    {
+      "categoria": "educacao",
+      "titulo": "Falta de articulação trava formação de gestores escolares no Brasil",
+      "resumo": "Um diagnóstico do Instituto Unibanco aponta que a desarticulação entre carreira, formação, apoio e avaliação dificulta o avanço sustentado na gestão escolar. O documento recomenda políticas integradas para destravar essa formação.",
+      "por_que_importa": "Organizações que capacitam gestores públicos podem usar esse diagnóstico para desenhar programas mais eficazes.",
+      "frente": "academia",
+      "frente_nome": "Academia",
+      "destaque": false,
+      "fonte": "Agência Brasil (Educação)",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares",
+      "data": "2026-12-05T14:32:00.000Z"
+    },
+    {
+      "categoria": "educacao",
+      "titulo": "Privacidade lidera preocupações dos brasileiros sobre IA",
+      "resumo": "Pesquisa da Fundação Itaú mostra que 49% dos brasileiros temem a coleta de dados pessoais sem controle pela IA, e 42% citam preocupação com imagens falsas. O levantamento é a segunda edição do estudo sobre consumo e uso de IA no país.",
+      "por_que_importa": "Empresas que usam IA com dados de clientes devem reforçar transparência e políticas de privacidade para manter confiança.",
+      "frente": "ia",
+      "frente_nome": "Transformação Digital e IA",
+      "destaque": false,
+      "fonte": "Agência Brasil (Educação)",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/ia-riscos-ligados-privacidade-lideram-preocupacoes-de-brasileiros",
+      "data": "2026-12-02T19:02:00.000Z"
     }
   ]
 }
